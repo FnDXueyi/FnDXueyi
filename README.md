@@ -1,4 +1,4 @@
-![Matrix code rain writes the name SYAHBANIO in teal glyphs, holds it, then lets it fall back into the rain](assets/banner-decode.gif)
+![An ASCII rocket launches, drops its stages and fairing, and its payload downlinks the name SYAHBANIO row by row over the Earth's limb](assets/banner-launch.gif)
 
 # Hi, I'm Syahbanio · @FnDXueyi
 
