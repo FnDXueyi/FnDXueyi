@@ -1,4 +1,4 @@
-![A teal black hole on the edge of the frame, pulling Matrix code rain into it](assets/banner.gif)
+![Matrix code rain writes the name SYAHBANIO in teal glyphs, holds it, then lets it fall back into the rain](assets/banner.gif)
 
 # Hi, I'm Syahbanio · @FnDXueyi
 
@@ -6,15 +6,9 @@ Indonesian developer and vibe coder enjoyer. I build small things: Roblox/Luau g
 
 > Still learning. Mostly just happy when it runs.
 
-## Stack
-
-- **Languages** · TypeScript · Luau · Rust · Python · JavaScript
-- **Web** · React · Next.js · Vite · Tailwind · shadcn/ui
-- **3D & motion** · three.js · React Three Fiber · Remotion · Blender
-- **Apps & backend** · Tauri · Node · Bun · FastAPI · Supabase · Postgres
-- **Ship** · Cloudflare · Docker · Vitest · Playwright
-
 ## Reach me
 
 - GitHub: [@FnDXueyi](https://github.com/FnDXueyi)
 - Site: https://Syahbanio.com
+- Instagram: [@fandykun_13](https://www.instagram.com/fandykun_13/)
+- Discord: [FnD. Starlight](https://discord.com/users/1269188495436546110)
