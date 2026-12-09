@@ -1,4 +1,4 @@
-![Matrix code rain writes the name SYAHBANIO in teal glyphs, holds it, then lets it fall back into the rain](assets/banner.gif)
+![Matrix code rain writes the name SYAHBANIO in teal glyphs, holds it, then lets it fall back into the rain](assets/banner-decode.gif)
 
 # Hi, I'm Syahbanio · @FnDXueyi
 
