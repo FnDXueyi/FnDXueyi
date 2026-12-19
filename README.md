@@ -1,5 +1,3 @@
-![An ASCII rocket launches, drops its stages and fairing, and its payload downlinks the name SYAHBANIO row by row over the Earth's limb](assets/banner-launch.gif)
-
 # Hi, I'm Syahbanio · @FnDXueyi
 
 Indonesian developer and vibe coder enjoyer. I build small things: Roblox/Luau game systems, web apps, desktop tools, and bots that automate the boring parts.
